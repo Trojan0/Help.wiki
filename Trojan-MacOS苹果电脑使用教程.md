@@ -1,1 +1,1 @@
-## Trojan MacOS苹果电脑使用教程
+## Trojan MacOS苹果使用教程
