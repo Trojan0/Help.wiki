@@ -2,9 +2,9 @@
 
 一.Trojan iPhone/iPad苹果iOS客户端下载 
 
-1.需使用美区苹果APPLEID账号购买Shadowrocket，[点击购买美区苹果APPLE ID账号](https://fk.t-j.xyz/product/5.html)
+1.需使用美区苹果APPLEID账号购买Shadowrocket，[点击购买美区苹果APPLE ID账号](https://github.com/Trojan0/Help/wiki/%E8%8B%B9%E6%9E%9C%E7%BE%8E%E5%9B%BD%E5%8C%BAAPPLE-ID%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
 
-2.推荐直接[购买小火箭Shadowrocket](https://fk.t-j.xyz/product/1.html)
+2.推荐直接[购买小火箭Shadowrocket](https://github.com/Trojan0/Help/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BAShadowrocket%E5%B0%8F%E7%81%AB%E7%AE%AD)
 
 二.Trojan iPhone/iPad苹果iOS客户端使用教程
 
