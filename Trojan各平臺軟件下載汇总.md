@@ -7,6 +7,8 @@
 <p>苹果IOS客户端 - 推荐<a href="https://fk.t-j.xyz/product/1.html" target="_blank">购买小火箭Shadowrocket</a></p>
 <p>各用戶端下載後使用簡單，添加掃碼二維碼節點即可使用</p>
 
+[Github-Trojan-Qt5支持Windows/MacOS/Linux历史版本](https://github.com/Trojan-Qt5/Trojan-Qt5/releases)
+
 ## 推荐使用Trojan
 
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
