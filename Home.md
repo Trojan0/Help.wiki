@@ -14,7 +14,7 @@ Trojan可以将科学上网流量，伪装为HTTPS网页浏览。相比Shadowsoc
 
 ## Trojan使用教程
 
-Trojan同样使用简单 [Trojan使用教程](https://github.com/Trojan0/Help/wiki/Trojan%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+Trojan同样使用简单，点击查看全网最全的[Trojan使用教程](https://github.com/Trojan0/Help/wiki/Trojan%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
 ## 推荐使用Trojan
 
