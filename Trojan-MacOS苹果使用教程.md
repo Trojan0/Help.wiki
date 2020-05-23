@@ -2,7 +2,7 @@
 
 一.Trojan MacOS客户端下载 
 
-1.[Trojan-Qt5-macOS.dmg](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-macOS.dmg)、[Github-Trojan-Qt5历史版本](https://github.com/Trojan-Qt5/Trojan-Qt5/releases)
+1.[Trojan-Qt5-macOS.dmg](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-macOS.dmg)
 
 二.Trojan MacOS客户端使用教程
 
