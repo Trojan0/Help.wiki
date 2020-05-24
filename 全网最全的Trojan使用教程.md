@@ -10,6 +10,8 @@
 
 5.[Trojan Linux使用教程](https://github.com/Trojan0/Help/wiki/Trojan-Linux%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
+<p>Telegram群组：<a href="http://t.me/Tr0jancom" target="_blank">http://t.me/Tr0jancom</a></p>
+
 ## 推荐使用Trojan
 
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
