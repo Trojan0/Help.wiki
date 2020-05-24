@@ -30,6 +30,8 @@ Trojan软件下载，点击查看[Trojan各平臺軟件用戶端下載汇总](ht
 
 各用戶端下載後使用簡單，添加掃碼二維碼節點即可使用
 
+<p>Telegram群组：<a href="http://t.me/Tr0jancom" target="_blank">http://t.me/Tr0jancom</a></p>
+
 ## 推荐使用Trojan
 
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
