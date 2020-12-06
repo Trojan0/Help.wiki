@@ -5,7 +5,7 @@
 <a href="https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.0.4/Trojan-Qt5-Linux.AppImage" target="_blank">Linux客户端</a>
 <a href="https://github.com/Trojan-Qt5/Trojan-Qt5/releases" target="_blank">Github-Trojan-Qt5历史版本</a></p>
 
-<p>2.苹果IOS客户端 - 推荐<a href="https://fk.t-j.xyz/product/1.html" target="_blank">购买小火箭Shadowrocket</a></p>
+<p>2.苹果IOS客户端 - 推荐<a href="https://appledi.github.io/buy" target="_blank">购买小火箭Shadowrocket</a></p>
 
 <p>3.<a href="https://github.com/trojan-gfw/igniter/releases/download/v0.9.3-beta/io.github.trojan_gfw.igniter-v0.9.3-beta-210000903-release.apk" target="_blank">Android客户端</a>
 <a href="https://github.com/trojan-gfw/igniter/releases" target="_blank">Github-igniter历史版本</a>
