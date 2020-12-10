@@ -9,6 +9,9 @@
 
 1.下载后解压文件，打开应用程序
 
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/dk.png)
+
+
 ## 快速上手
 
 适用大部分服务商提供Clash配置的用户
