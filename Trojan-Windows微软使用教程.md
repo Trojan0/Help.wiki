@@ -29,6 +29,8 @@
 
 #### URL导入
 
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/dy.png)
+
 点击界面左侧菜单Profiles，在顶部输入框填入URL并点击Download即可，下载完成后点击对应的配置文件即可载入
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/quickstart2.png)
