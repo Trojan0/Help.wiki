@@ -1,8 +1,9 @@
-## Trojan Windows微软使用教程
+## Trojan Windows微软使用教程 如何在 Clash for Windows上配置服务
 
 一.Trojan Windows客户端下载 
 
-1.[Trojan-Qt5-Windows.7z](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-Windows.7z)
+<p><a href="https://github.com/Fndroid/clash_for_windows_pkg/releases" target="_blank">Windows客户端-Clash</a>
+</p>
 
 二.Trojan Windows客户端使用教程
 
