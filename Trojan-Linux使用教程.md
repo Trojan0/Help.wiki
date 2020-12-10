@@ -1,5 +1,9 @@
 ## Trojan Linux使用教程
 
+<a href="https://github.com/Dreamacro/clash/releases" target="_blank">Linux客户端-Clash</a>
+
+<a href="https://github.com/Dreamacro/clash" target="_blank">Github-Clash</a>
+
 一.Trojan Linux客户端下载 
 
 1.[Trojan-Qt5-Linux.7z](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-Linux.7z)
