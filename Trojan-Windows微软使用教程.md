@@ -13,33 +13,35 @@
 
 适用大部分服务商提供Clash配置的用户
 
-### 启动
+### 客户端下载 Trojan Windows
 
-首次启动Clash for Windows后会出现下图所示界面代表启动成功：
+<p><a href="https://github.com/Fndroid/clash_for_windows_pkg/releases/download/0.13.6/Clash.for.Windows-0.13.6-win.7z" target="_blank">Windows客户端-Clash</a><p>
+</p><a href="https://github.com/Fndroid/clash_for_windows_pkg/releases" target="_blank">Windows客户端-Clash-历史版本</a>
+</p>
+
+### 启动Clash for Windows
+
+下载后解压文件，打开应用程序，首次启动Clash for Windows后会出现下图所示界面代表启动成功：
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/quickstart1.png)
 
 ### 导入配置文件
 
-导入配置文件有如下两个途径：
-- URL导入
-- 本地文件拖拽导入
+导入配置文件途径：我的订阅-一键订阅-复制订阅地址
 
-一般情况下，URL及配置文件都由服务商提供复制或下载
+点击界面左侧菜单Profiles，在顶部输入框填入复制的订阅URL并点击Download即可，下载完成后点击对应的配置文件即可载入
 
-#### URL导入
-
-![](https://raw.githubusercontent.com/Trojan0/Help/master/img/dy.png)
-
-点击界面左侧菜单Profiles，在顶部输入框填入URL并点击Download即可，下载完成后点击对应的配置文件即可载入
+如下载失败，请重试，如果非网络问题，请检查复制的订阅地址是否为Clash订阅地址。
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/quickstart2.png)
 
-#### 本地文件拖拽导入
+出现Success代表成功获取了托管地址的节点数据，您可以在「Proxies」里选择节点。
 
-如果无法通过URL下载配置文件，则可以尝试在浏览器中下载配置文件后通过拖拽方式导入
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/ui-proxies1.png)
 
-![](https://raw.githubusercontent.com/Trojan0/Help/master/img/quickstart3.gif)
+Rule规则模式会将需要代理的外部流量代理，国内网站和应用不会受到影响，也不会消耗您的订阅流量。
+
+Global全局模式会将所有请求直接发往代理服务器。
 
 ### 打开系统代理及开机自启选项
 
