@@ -8,9 +8,33 @@
 
 二.Trojan iPhone/iPad苹果iOS客户端使用教程
 
-1.下载后打开应用程序
+### 苹果IOS软件下载
 
-2.复制节点链接或者扫码二维码添加节点
+Shadowrocket 是一个付费工具，由于众所周知的原因已经在国内 App Store 下架，用户需要自行从美区 App Store 购买。
+
+推荐：<a href="https://appledi.github.io/buy" target="_blank">iOS客户端-购买小火箭Shadowrocket</a>
+
+###  导入配置文件
+
+打开 Shadowrocket，选中「首页」选项卡，点击右上角的「+」。
+
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/ios1.png)
+
+在「添加节点」中选择「Subscribe」类型。将复制的订阅地址链接填入下面「URL」文本框中，点击完成。
+
+导入配置文件途径：我的订阅-一键订阅-复制订阅地址
+
+###  如何使用
+
+回到首页后会看到「服务器订阅」以及所有的节点。
+
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/ios2.png)
+
+选择需要使用的节点，点击第一排开关打开 Shadowrocket 即可使用。
+
+###  完成！
+
+默认配置完成，最后打开google.com进行测试。
 
 ## 推荐使用Trojan
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
