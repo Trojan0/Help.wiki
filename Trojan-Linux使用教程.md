@@ -4,15 +4,11 @@
 
 <a href="https://github.com/Dreamacro/clash" target="_blank">Github-Clash</a>
 
-一.Trojan Linux客户端下载 
+[使用文档](https://github.com/Dreamacro/clash/wiki)
 
-1.[Trojan-Qt5-Linux.7z](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-Linux.7z)
 
-二.Trojan Linux客户端使用教程
+***
 
-1.下载后解压打开应用程序
-
-2.复制节点链接或者扫码二维码添加节点
 
 ## 推荐使用Trojan
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
