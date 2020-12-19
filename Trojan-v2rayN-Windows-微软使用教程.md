@@ -2,15 +2,15 @@
 
 如何在 v2rayN for Windows上配置服务
 
-一.v2rayN Windows客户端下载 
+### v2rayN Windows客户端下载 
 
 <p><a href="https://github.com/2dust/v2rayN/releases/download/3.29/v2rayN-Core.zip" target="_blank">推荐-Windows客户端-v2rayN</a></p>
 
 <p><a href="https://github.com/2dust/v2rayN/releases" target="_blank">Windows客户端-v2rayN-其他版本</a></p>
 
-二.v2rayN Windows客户端使用教程
+### v2rayN Windows客户端使用教程
 
-1.下载后解压文件，打开应用程序
+下载后解压文件，打开应用程序
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/n1.png)
 
