@@ -38,7 +38,7 @@
 
 最后一步，在电脑右下角 右键单击v2rayN 小图标-http代理-PAC模式【推荐】
 
-![](https://raw.githubusercontent.com/Trojan0/Help/master/img/n5.png)
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/n6.png)
 
 http代理选择说明
 
