@@ -1,4 +1,7 @@
 ## Trojan各平臺軟件用戶端下載汇总
+
+***
+
 <p><a href="https://github.com/Fndroid/clash_for_windows_pkg/releases/download/0.13.7/Clash.for.Windows.Setup.0.13.7.exe" target="_blank">Windows客户端-Clash</a></p>
 
 <p><a href="https://github.com/yichengchen/clashX/releases/download/1.31.2/ClashX.dmg" target="_blank">MacOS客户端-ClashX</a></p>
@@ -23,6 +26,8 @@
 
 <a href="https://github.com/Dreamacro/clash/releases" target="_blank">Linux客户端-Clash</a>
 </p>
+
+***
 
 Trojan使用简单，点击查看[全网最全的Trojan使用教程](https://github.com/Trojan0/Help/wiki/%E5%85%A8%E7%BD%91%E6%9C%80%E5%85%A8%E7%9A%84Trojan%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
