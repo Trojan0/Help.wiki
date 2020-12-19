@@ -40,17 +40,6 @@
 以上配置完成，打开google.com测试
 
 
-
-一.Trojan MacOS客户端下载 
-
-1.[Trojan-Qt5-macOS.dmg](https://github.com/Trojan-Qt5/Trojan-Qt5/releases/download/v1.1.2/Trojan-Qt5-macOS.dmg)
-
-二.Trojan MacOS客户端使用教程
-
-1.下载后安装应用程序
-
-2.复制节点链接或者扫码二维码添加节点
-
 ## 推荐使用Trojan
 <p><a href="https://trojan0.github.io/" target="_blank">推荐使用Trojan抗封鎖協定</a></p>
 <a href="https://trojan0.github.io/">
