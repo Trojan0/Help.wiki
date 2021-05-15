@@ -36,16 +36,19 @@
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/n5.png)
 
-最后一步，在电脑右下角 右键单击v2rayN 小图标-http代理-PAC模式【推荐】
+最后一步，老版本，在电脑右下角 右键单击v2rayN 小图标-http代理-PAC模式【推荐】
 
 ![](https://raw.githubusercontent.com/Trojan0/Help/master/img/n6.png)
 
-http代理选择说明
+最后一步，新版本，在电脑右下角 右键单击v2rayN 小图标-系统代理-不改变系统代理【推荐】
 
-PAC模式-会将需要代理的外部流量代理，国内网站和应用不会受到影响，也不会消耗您的订阅流量。
+![](https://raw.githubusercontent.com/Trojan0/Help/master/img/nv1.jpg)
 
-全局模式-会将所有请求直接发往代理服务器。
+http系统代理选择说明
 
+PAC模式或不改变系统代理-会将需要代理的外部流量代理，国内网站和应用不会受到影响，也不会消耗您的订阅流量。
+
+全局模式或自动配置系统代理-会将所有请求直接发往代理服务器。
 
 ### 完成！
 
